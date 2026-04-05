@@ -1,0 +1,5 @@
+Flask==2.2.2
+numpy==1.19.3
+keras==2.4.3
+Pillow==10.0.0
+gunicorn

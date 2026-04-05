@@ -1,0 +1,63 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+#  Usually these files are covered by other .gitignore entries already,
+#  but including them can't hurt.
+build/
+dist/
+*.egg
+.PyInstaller/
+
+# PyEnv
+.pyenv/
+
+# Conda environments
+#  (from readme.md instructions)
+envs/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large model/audio files (optional: include if not needed in repo)
+*.h5
+*.wav
+my_model2.h5
+7-Sisters.wav
+temp.wav
+
+# Environment variables
+.env
+
